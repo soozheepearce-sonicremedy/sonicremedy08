@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audiosensory Formula 08: Angel Recall — Sonic Remedy | Soozhee</title>
+  <meta name="description" content="Audiosensory Formula 08: Angel Recall by Soozhee. Sonic Remedy : Audiosensory Resonance." />
+  <meta property="og:title" content="Audiosensory Formula 08: Angel Recall — Sonic Remedy | Soozhee" />
+  <meta property="og:description" content="Press play from the beginning — or choose the song that jumps out at you today." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sonicremedy08.vercel.app" />
+  <meta property="og:image" content="assets/covers/af8-cover-01.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header>
+    <div class="container nav">
+      <div class="formula-selector">
+        <button class="logo formula-menu-trigger" id="formulaMenuButton" type="button" aria-expanded="false" aria-controls="formulaMenu">
+          <span class="logo-mark">SR</span>
+          <div class="logo-text">
+            <span class="logo-title">Sonic Remedy</span>
+            <span class="logo-sub">Audiosensory Resonance</span>
+          </div>
+          <span class="formula-chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="formula-menu" id="formulaMenu" role="menu">
+          <div class="formula-menu-heading">Audiosensory Formulas</div>
+          <a class="formula-option" role="menuitem" href="https://sonicremedy01.vercel.app"><span>01</span><strong>Emotional Detox</strong></a>
+          <a class="formula-option" role="menuitem" href="https://sonicremedy02.vercel.app"><span>02</span><strong>Trust Your Path</strong></a>
+          <div class="formula-option unavailable" role="menuitem" aria-disabled="true"><span>03</span><strong>No Regret</strong><em>Coming Soon</em></div>
+          <div class="formula-option unavailable" role="menuitem" aria-disabled="true"><span>04</span><strong>Letting Go</strong><em>Coming Soon</em></div>
+          <div class="formula-option unavailable" role="menuitem" aria-disabled="true"><span>05</span><strong>Unapologetic Creation</strong><em>Coming Soon</em></div>
+          <a class="formula-option" role="menuitem" href="https://sonicremedy06.vercel.app"><span>06</span><strong>Alien Frequencies</strong></a>
+          <a class="formula-option" role="menuitem" href="https://sonicremedy07.vercel.app"><span>07</span><strong>Sleep Sequence</strong></a>
+          <div class="formula-option current" role="menuitem" aria-current="page"><span>08</span><strong>Angel Recall</strong><em>Current</em></div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#listen">Play Playlist</a>
+        <a href="#explore">Explore the Songs</a>
+        <a href="#cta">Share</a>
+      </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#listen" onclick="closeMobileMenu()">Play Playlist</a>
+      <a href="#explore" onclick="closeMobileMenu()">Explore the Songs</a>
+      <a href="#cta" onclick="closeMobileMenu()">Share</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO + PLAYLIST PLAYER -->
+    <section class="hero" id="listen">
+      <div class="container">
+        <div class="hero-header">
+          <div class="badge">Sonic Remedy · Audiosensory Resonance</div>
+          <img class="af1-title-img" src="assets/af8-title.png" alt="Audiosensory Formula 08: Angel Recall" />
+        </div>
+
+        <div class="playlist-player">
+          <div class="player-cover-wrap">
+            <img id="playerCover" class="player-cover" src="assets/covers/af8-cover-01.png" alt="Cover art" />
+          </div>
+          <div class="player-controls">
+            <div class="now-playing">
+              <div class="track-num" id="nowPlayingNum">Track 01 of 6</div>
+              <div class="track-name" id="nowPlayingTitle">Poushekee</div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-bar" id="progressBar">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+              <div class="time">
+                <span id="currentTime">0:00</span>
+                <span id="duration">0:00</span>
+              </div>
+            </div>
+            <div class="transport">
+              <button class="ctrl-btn" id="prevBtn" aria-label="Previous">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+              </button>
+              <button class="ctrl-btn play-main" id="playBtn" aria-label="Play">
+                <svg id="playIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                <svg id="pauseIcon" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+              </button>
+              <button class="ctrl-btn" id="nextBtn" aria-label="Next">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+              </button>
+            </div>
+            <div class="playlist-list" id="playlistList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPLORE THE SONGS -->
+    <section class="section" id="explore">
+      <div class="container">
+        <h2 class="section-title">Explore the Song</h2>
+        <p class="section-sub">Tap any cover to view full-size. Share what resonates. Stream on your preferred platform.</p>
+        <div class="grid songs-grid" id="songsGrid"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="cta">
+      <div class="container">
+        <h2>Listen. Notice what catches.</h2>
+        <p>Press play from the beginning — or choose the song that jumps out at you today.</p>
+        <div class="share-bar" style="justify-content:center;">
+          <button class="share-btn primary" onclick="sharePage()">Share this playlist</button>
+          <button class="share-btn" onclick="copyPageLink()">Copy link</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="footer-brand">Sonic Remedy : Audiosensory Resonance</p>
+      <p>Audiosensory Formula 08: Angel Recall · Vocals, lyrics & composed by Soozhee · Produced by Caelverum Music</p>
+      <p class="fineprint">© Soozhee and Caelverum Music. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" aria-label="Close">×</button>
+      <img id="lightboxImg" src="" alt="Full size cover art" />
+      <div class="lightbox-actions" id="lightboxActions"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
